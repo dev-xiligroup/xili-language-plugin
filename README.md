@@ -1,6 +1,8 @@
 # xili-language-plugin
 multilingual plugin for WordPress since 2009.
 
+**In light of technical and other developments, after more than 15 years, the development of WordPress extensions has been discontinued and has been closed in the Wordpress Plugin Directory. Here, The pages here are still being kept for historical archival purposes.**
+
 The first wp plugin based on custom taxonomy introduced in WP 2.3 (here named language).
 
 This version 2.23+ contains new features to describe and use languages. Language is now an object (defined in class Xili-Language-Term ) containing all properties of a language as native name or ISO series and more and more (*).
